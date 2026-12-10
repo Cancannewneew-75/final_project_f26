@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+    <title>My Favorites | StudySpot</title>
+
+    <link rel="stylesheet" href="css/html5reset.css">
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+<body data-page="favorites">
+
+    <header class="site-header">
+  <a class="skip-link" href = "#main">Skip to Main Content</a>
+        <img class="site-logo" src="images/UMSI_signature_vertical_informal_solidblue.jpg" alt="UMSI Logo">
+        <nav class="site-nav" aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Find a Spot</a></li>
+                <li><a href="favorites.html" aria-current="page">My Favorites</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+    <h1>My Favorites</h1>
+
+    </header>
+    <main id="main" class="site-main">
+    <section class="intro-panel">
+      <h2>Your Saved Study Spaces</h2>
+      <p>Keep your favorite study spaces in one place. Your favorites are saved in this browser.</p>
+    </section>
+    <section aria-labelledby="saved-heading">
+      <h2 id="saved-heading" tabindex="-1">Saved Spaces</h2>
+      <p id="result-count" role="status" aria-atomic="true"></p>
+      <p id="favorite-status" role="status" aria-atomic="true"></p>
+      <div id="spot-list" class="spot-grid">
+        <article class="spot-card"
+                  data-id="hatcher"
+                  data-campus="Central Campus"
+                  data-noise="quiet"
+                  data-group="false">
+          <p class="campus-label">Central Campus</p>
+          <h3>Hatcher Reference Reading Room</h3>
+          <p class="spot-features">Quiet · Individual focus</p>
+          <p>A historic reading room in Hatcher North for quiet, individual study.</p>
+          <a href="https://www.lib.umich.edu/visit-and-study/study-spaces/quiet-study-spaces/hatcher-reference-reading-room/">Library details</a>
+          <button type="button" class="save-button" aria-pressed="false">Save</button>
+        </article>
+        <article class="spot-card"
+                  data-id="shapiro-first"
+                  data-campus="Central Campus"
+                  data-noise="conversational"
+                  data-group="true">
+          <p class="campus-label">Central Campus</p>
+          <h3>Shapiro Floor 1</h3>
+          <p class="spot-features">Conversational · Group-friendly</p>
+          <p>An open study area with different seating options for working alongside others.</p>
+          <a href="https://www.lib.umich.edu/visit-and-study/study-spaces/conversational-study-spaces/shapiro-floor-1/">Library details</a>
+          <button type="button" class="save-button" aria-pressed="false">Save</button>
+        </article>
+        <article class="spot-card"
+                  data-id="aael-stacks"
+                  data-campus="North Campus"
+                  data-noise="quiet"
+                  data-group="false">
+          <p class="campus-label">North Campus</p>
+          <h3>Duderstadt Floor 2 Stacks</h3>
+          <p class="spot-features">Quiet · Individual focus</p>
+          <p>Find a quiet place among the AAEL book stacks or a tucked-away window seat.</p>
+          <a href="https://www.lib.umich.edu/visit-and-study/study-spaces/quiet-study-spaces/art-architecture-and-engineering-library-floor-2-stacks-spaces/">Library details</a>
+          <button type="button" class="save-button" aria-pressed="false">Save</button>
+        </article>
+        <article class="spot-card"
+                  data-id="shapiro-reading"
+                  data-campus="Central Campus"
+                  data-noise="quiet"
+                  data-group="false">
+          <p class="campus-label">Central Campus</p>
+          <h3>Shapiro Reading Room</h3>
+          <p class="spot-features">Quiet · Individual focus</p>
+          <p>Reading tables and other seating for focused, individual study in Shapiro Library.</p>
+          <a href="https://www.lib.umich.edu/visit-and-study/study-spaces/quiet-study-spaces/shapiro-reading-room/">Library details</a>
+          <button type="button" class="save-button" aria-pressed="false">Save</button>
+        </article>
+        <article class="spot-card"
+                  data-id="clark"
+                  data-campus="Central Campus"
+                  data-noise="conversational"
+                  data-group="true">
+          <p class="campus-label">Central Campus</p>
+          <h3>Clark Commons</h3>
+          <p class="spot-features">Conversational · Group-friendly</p>
+          <p>A bright, active area in Hatcher with seating for studying alone or with a group.</p>
+          <a href="https://www.lib.umich.edu/visit-and-study/study-spaces/conversational-study-spaces/clark-commons-seating-areas/">Library details</a>
+          <button type="button" class="save-button" aria-pressed="false">Save</button>
+        </article>
+        <article class="spot-card"
+                  data-id="aael-computing"
+                  data-campus="North Campus"
+                  data-noise="conversational"
+                  data-group="true">
+          <p class="campus-label">North Campus</p>
+          <h3>Duderstadt Computing Spaces</h3>
+          <p class="spot-features">Conversational · Group-friendly</p>
+          <p>Work with a group or use an external monitor in the AAEL Floor 2 computing area.</p>
+          <a href="https://www.lib.umich.edu/visit-and-study/study-spaces/conversational-study-spaces/art-architecture-and-engineering-library-floor-2-computing-spaces/">Library details</a>
+          <button type="button" class="save-button" aria-pressed="false">Save</button>
+        </article>
+      </div>
+      <div id="empty-message" hidden>
+          <p>You have no saved spaces yet.</p>
+          <a href="index.html">Find a study space</a>
+      </div>
+    </section>
+    </main>
+    <footer class="site-footer">
+      <p>StudySpot | SI 539 Final Project</p>
+      <p>A student-made guide to studying at U-M.</p>
+      <p><a href="https://www.lib.umich.edu/locations-and-hours/">U-M Library locations and hours</a></p>
+      <p>&copy; <span id="year"></span> StudySpot</p>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
